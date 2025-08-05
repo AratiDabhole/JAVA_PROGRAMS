@@ -9,11 +9,13 @@ public class ConstructorOverloading {
 	ConstructorOverloading(int a)
 	{
 		System.out.println("2nd");
+		System.out.println("Value of a is:" +a);
 	}
 	public static void main(String[] args) 
 	{
 		new ConstructorOverloading();
 		 new ConstructorOverloading(300);
+		 
 
 	}
 
